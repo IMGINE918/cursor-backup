@@ -1,0 +1,6 @@
+extensions/
+plugins/
+skills-cursor/
+*.log
+*.tmp
+*.lock
